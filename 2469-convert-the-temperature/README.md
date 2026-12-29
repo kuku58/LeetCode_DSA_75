@@ -1,0 +1,60 @@
+# [2469. Convert the Temperature](https://leetcode.com/problems/convert-the-temperature/)
+
+**Difficulty:** Easy  
+**Acceptance Rate:** 90.1%  
+**Topics:** `Math`
+
+### Solution Performance
+
+| Language | Runtime | Memory | Testcases | Solved | Submission |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Python | 0 ms (Beats 100.00%) | 12.4 MB (Beats 16.65%) | 74/74 | 2026-07-24 | [View](https://leetcode.com/submissions/detail/2079458436/) |
+
+---
+
+You are given a non-negative floating point number rounded to two decimal places `celsius`, that denotes the **temperature in Celsius**.
+
+You should convert Celsius into **Kelvin** and **Fahrenheit** and return it as an array `ans = [kelvin, fahrenheit]`.
+
+Return *the array `ans`. *Answers within `10^-5` of the actual answer will be accepted.
+
+**Note that:**
+
+- `Kelvin = Celsius + 273.15`
+
+- `Fahrenheit = Celsius * 1.80 + 32.00`
+
+**Example 1:**
+
+```text
+Input: celsius = 36.50
+Output: [309.65000,97.70000]
+Explanation: Temperature at 36.50 Celsius converted in Kelvin is 309.65 and converted in Fahrenheit is 97.70.
+```
+
+**Example 2:**
+
+```text
+Input: celsius = 122.11
+Output: [395.26000,251.79800]
+Explanation: Temperature at 122.11 Celsius converted in Kelvin is 395.26 and converted in Fahrenheit is 251.798.
+```
+
+**Constraints:**
+
+- `0 <= celsius <= 1000`
+
+---
+
+### Hints
+
+<details>
+<summary>Hint 1</summary>
+
+Implement formulas that are given in the statement.
+
+</details>
+
+### Similar Problems
+
+- [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple/) (Easy)
