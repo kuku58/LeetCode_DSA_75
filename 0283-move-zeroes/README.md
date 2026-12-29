@@ -8,7 +8,7 @@
 
 | Language | Runtime | Memory | Testcases | Solved | Submission |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| Python | 395 ms (Beats 8.46%) | 13.3 MB (Beats 87.60%) | 75/75 | 2026-08-04 | [View](https://leetcode.com/submissions/detail/2093769195/) |
+| Python3 | 5 ms (Beats 50.77%) | 20.4 MB (Beats 20.93%) | 75/75 | 2026-12-16 | [View](https://leetcode.com/submissions/detail/2218467951/) |
 
 ---
 
