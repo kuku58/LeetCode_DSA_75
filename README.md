@@ -7,7 +7,7 @@ Automatically synced with **GitoLeetSync**.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **70** | 42 | 27 | 1 |
+| **71** | 43 | 27 | 1 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -51,6 +51,7 @@ Automatically synced with **GitoLeetSync**.
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | python3 | 5 ms | 20.3 MB | [Code](./0724-find-pivot-index/0724-find-pivot-index.py) |
 | 735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Medium | python3 | 13 ms | 20.4 MB | [Code](./0735-asteroid-collision/0735-asteroid-collision.py) |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | python | 0 ms | 12.9 MB | [Code](./0867-transpose-matrix/0867-transpose-matrix.py) |
+| 872 | [Leaf-Similar Trees](https://leetcode.com/problems/leaf-similar-trees/) | Easy | python3 | 0 ms | 19.4 MB | [Code](./0872-leaf-similar-trees/0872-leaf-similar-trees.py) |
 | 905 | [Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/) | Easy | python | 11 ms | 12.9 MB | [Code](./0905-sort-array-by-parity/0905-sort-array-by-parity.py) |
 | 933 | [Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | python3 | 83 ms | 24.3 MB | [Code](./0933-number-of-recent-calls/0933-number-of-recent-calls.py) |
 | 976 | [Largest Perimeter Triangle](https://leetcode.com/problems/largest-perimeter-triangle/) | Easy | python | 12 ms | 13.2 MB | [Code](./0976-largest-perimeter-triangle/0976-largest-perimeter-triangle.py) |
