@@ -7,7 +7,7 @@ Automatically synced with **GitoLeetSync**.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **68** | 42 | 25 | 1 |
+| **69** | 42 | 26 | 1 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -42,6 +42,7 @@ Automatically synced with **GitoLeetSync**.
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | Easy | python | 167 ms | 12.7 MB | [Code](./0387-first-unique-character-in-a-string/0387-first-unique-character-in-a-string.py) |
 | 392 | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Easy | python3 | 1 ms | 19.3 MB | [Code](./0392-is-subsequence/0392-is-subsequence.py) |
 | 394 | [Decode String](https://leetcode.com/problems/decode-string/) | Medium | python3 | 1 ms | 19.3 MB | [Code](./0394-decode-string/0394-decode-string.py) |
+| 437 | [Path Sum III](https://leetcode.com/problems/path-sum-iii/) | Medium | python3 | 586 ms | 20.6 MB | [Code](./0437-path-sum-iii/0437-path-sum-iii.py) |
 | 443 | [String Compression](https://leetcode.com/problems/string-compression/) | Medium | python3 | 3 ms | 19.3 MB | [Code](./0443-string-compression/0443-string-compression.py) |
 | 561 | [Array Partition](https://leetcode.com/problems/array-partition/) | Easy | python | 139 ms | 13.7 MB | [Code](./0561-array-partition/0561-array-partition.py) |
 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | python3 | 10 ms | 19.7 MB | [Code](./0605-can-place-flowers/0605-can-place-flowers.py) |
