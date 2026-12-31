@@ -7,7 +7,7 @@ Automatically synced with **GitoLeetSync**.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **66** | 42 | 23 | 1 |
+| **67** | 42 | 24 | 1 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -29,6 +29,7 @@ Automatically synced with **GitoLeetSync**.
 | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | Easy | python | 1 ms | 12.3 MB | [Code](./0202-happy-number/0202-happy-number.py) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | python | 102 ms | 28.6 MB | [Code](./0217-contains-duplicate/0217-contains-duplicate.py) |
 | 229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | Medium | python | 31 ms | 18.2 MB | [Code](./0229-majority-element-ii/0229-majority-element-ii.py) |
+| 236 | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | Medium | python3 | 163 ms | 50.6 MB | [Code](./0236-lowest-common-ancestor-of-a-binary-tree/0236-lowest-common-ancestor-of-a-binary-tree.py) |
 | 238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | python3 | 31 ms | 25.4 MB | [Code](./0238-product-of-array-except-self/0238-product-of-array-except-self.py) |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | python | 15 ms | 13.4 MB | [Code](./0268-missing-number/0268-missing-number.py) |
 | 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | python3 | 5 ms | 20.4 MB | [Code](./0283-move-zeroes/0283-move-zeroes.py) |
