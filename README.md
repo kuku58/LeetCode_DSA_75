@@ -7,7 +7,7 @@ Automatically synced with **GitoLeetSync**.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **72** | 44 | 27 | 1 |
+| **73** | 44 | 28 | 1 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -51,6 +51,7 @@ Automatically synced with **GitoLeetSync**.
 | 649 | [Dota2 Senate](https://leetcode.com/problems/dota2-senate/) | Medium | python3 | 16 ms | 19.7 MB | [Code](./0649-dota2-senate/0649-dota2-senate.py) |
 | 724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | python3 | 5 ms | 20.3 MB | [Code](./0724-find-pivot-index/0724-find-pivot-index.py) |
 | 735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Medium | python3 | 13 ms | 20.4 MB | [Code](./0735-asteroid-collision/0735-asteroid-collision.py) |
+| 841 | [Keys and Rooms](https://leetcode.com/problems/keys-and-rooms/) | Medium | python3 | 2 ms | 20.2 MB | [Code](./0841-keys-and-rooms/0841-keys-and-rooms.py) |
 | 867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | python | 0 ms | 12.9 MB | [Code](./0867-transpose-matrix/0867-transpose-matrix.py) |
 | 872 | [Leaf-Similar Trees](https://leetcode.com/problems/leaf-similar-trees/) | Easy | python3 | 0 ms | 19.4 MB | [Code](./0872-leaf-similar-trees/0872-leaf-similar-trees.py) |
 | 905 | [Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity/) | Easy | python | 11 ms | 12.9 MB | [Code](./0905-sort-array-by-parity/0905-sort-array-by-parity.py) |
