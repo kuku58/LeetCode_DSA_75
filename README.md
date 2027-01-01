@@ -7,7 +7,7 @@ Automatically synced with **GitoLeetSync**.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **71** | 43 | 27 | 1 |
+| **72** | 44 | 27 | 1 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -22,6 +22,7 @@ Automatically synced with **GitoLeetSync**.
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | python | 0 ms | 12.4 MB | [Code](./0048-rotate-image/0048-rotate-image.py) |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | python | 32 ms | 18 MB | [Code](./0049-group-anagrams/0049-group-anagrams.py) |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | python | 0 ms | 12.3 MB | [Code](./0066-plus-one/0066-plus-one.py) |
+| 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | python3 | 4 ms | 22.9 MB | [Code](./0104-maximum-depth-of-binary-tree/0104-maximum-depth-of-binary-tree.py) |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | python | 7 ms | 14 MB | [Code](./0125-valid-palindrome/0125-valid-palindrome.py) |
 | 136 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | python | 4775 ms | 13.9 MB | [Code](./0136-single-number/0136-single-number.py) |
 | 151 | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Medium | python3 | 3 ms | 19 MB | [Code](./0151-reverse-words-in-a-string/0151-reverse-words-in-a-string.py) |
