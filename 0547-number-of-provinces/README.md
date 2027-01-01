@@ -1,0 +1,61 @@
+# [547. Number of Provinces](https://leetcode.com/problems/number-of-provinces/)
+
+**Difficulty:** Medium  
+**Acceptance Rate:** 71.4%  
+**Topics:** `Depth-First Search` · `Breadth-First Search` · `Union-Find` · `Graph Theory`
+
+### Solution Performance
+
+| Language | Runtime | Memory | Testcases | Solved | Submission |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Python3 | 5 ms (Beats 61.52%) | 21.5 MB (Beats 17.79%) | 114/114 | 2027-01-01 | [View](https://leetcode.com/submissions/detail/2229501607/) |
+
+---
+
+There are `n` cities. Some of them are connected, while some are not. If city `a` is connected directly with city `b`, and city `b` is connected directly with city `c`, then city `a` is connected indirectly with city `c`.
+
+A **province** is a group of directly or indirectly connected cities and no other cities outside of the group.
+
+You are given an `n x n` matrix `isConnected` where `isConnected[i][j] = 1` if the `i^th` city and the `j^th` city are directly connected, and `isConnected[i][j] = 0` otherwise.
+
+Return *the total number of **provinces***.
+
+**Example 1:**
+
+![Problem diagram](https://assets.leetcode.com/uploads/2020/12/24/graph1.jpg)
+
+```text
+Input: isConnected = [[1,1,0],[1,1,0],[0,0,1]]
+Output: 2
+```
+
+**Example 2:**
+
+![Problem diagram](https://assets.leetcode.com/uploads/2020/12/24/graph2.jpg)
+
+```text
+Input: isConnected = [[1,0,0],[0,1,0],[0,0,1]]
+Output: 3
+```
+
+**Constraints:**
+
+- `1 <= n <= 200`
+
+- `n == isConnected.length`
+
+- `n == isConnected[i].length`
+
+- `isConnected[i][j]` is `1` or `0`.
+
+- `isConnected[i][i] == 1`
+
+- `isConnected[i][j] == isConnected[j][i]`
+
+### Similar Problems
+
+- [Number of Connected Components in an Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) (Medium)
+- [Robot Return to Origin](https://leetcode.com/problems/robot-return-to-origin/) (Easy)
+- [Sentence Similarity](https://leetcode.com/problems/sentence-similarity/) (Easy)
+- [Sentence Similarity II](https://leetcode.com/problems/sentence-similarity-ii/) (Medium)
+- [The Earliest Moment When Everyone Become Friends](https://leetcode.com/problems/the-earliest-moment-when-everyone-become-friends/) (Medium)

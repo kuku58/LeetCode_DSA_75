@@ -7,7 +7,7 @@ Automatically synced with **GitoLeetSync**.
 
 | Total Solved | Easy | Medium | Hard |
 | :---: | :---: | :---: | :---: |
-| **73** | 44 | 28 | 1 |
+| **74** | 44 | 29 | 1 |
 
 | # | Problem | Difficulty | Language | Runtime | Memory | Solution |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -45,6 +45,7 @@ Automatically synced with **GitoLeetSync**.
 | 394 | [Decode String](https://leetcode.com/problems/decode-string/) | Medium | python3 | 1 ms | 19.3 MB | [Code](./0394-decode-string/0394-decode-string.py) |
 | 437 | [Path Sum III](https://leetcode.com/problems/path-sum-iii/) | Medium | python3 | 586 ms | 20.6 MB | [Code](./0437-path-sum-iii/0437-path-sum-iii.py) |
 | 443 | [String Compression](https://leetcode.com/problems/string-compression/) | Medium | python3 | 3 ms | 19.3 MB | [Code](./0443-string-compression/0443-string-compression.py) |
+| 547 | [Number of Provinces](https://leetcode.com/problems/number-of-provinces/) | Medium | python3 | 5 ms | 21.5 MB | [Code](./0547-number-of-provinces/0547-number-of-provinces.py) |
 | 561 | [Array Partition](https://leetcode.com/problems/array-partition/) | Easy | python | 139 ms | 13.7 MB | [Code](./0561-array-partition/0561-array-partition.py) |
 | 605 | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Easy | python3 | 10 ms | 19.7 MB | [Code](./0605-can-place-flowers/0605-can-place-flowers.py) |
 | 643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | python3 | 99 ms | 29.5 MB | [Code](./0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.py) |
